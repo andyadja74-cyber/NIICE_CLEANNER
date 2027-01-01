@@ -365,7 +365,7 @@ public class MainActivity extends Activity {
                 double a=(System.currentTimeMillis()-epoch)*(active?0.0015:0.00045)+i*Math.PI*2/5;
                 float px=cx+(float)Math.cos(a)*(r+dp(15));
                 float py=cy+(float)Math.sin(a)*(r+dp(15));
-                paint.setColor(i%2==0?CYAN:PURPLE); c.drawCircle(px,py,dp(active?2:1.5f),paint);
+                paint.setColor(i%2==0?CYAN:PURPLE); c.drawCircle(px,py,dp(active?2:1),paint);
             }
             paint.setStyle(Paint.Style.FILL); paint.setTextAlign(Paint.Align.CENTER); paint.setColor(Color.WHITE); paint.setTypeface(Typeface.create(Typeface.DEFAULT, Typeface.BOLD)); paint.setTextSize(dp(35));
             c.drawText(active ? "≈" : "✦", cx, cy+dp(12), paint);
